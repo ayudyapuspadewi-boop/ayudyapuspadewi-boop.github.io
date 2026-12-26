@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id" data-mode="pink">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brainware dan Profesi Digital | Ayudya Puspa Dewi</title>
+<style>
+:root,[data-mode=pink]{--bg:#fff3f8;--card:#fff;--tx:#4a2f45;--ac:#b83280;--line:#fbd0e4;--g1:#ffc2dc;--g2:#e7c6ff;--g3:#c3e4ff}
+[data-mode=ungu]{--bg:#f6f2ff;--card:#fff;--tx:#382d56;--ac:#6d48c9;--line:#ded1fb;--g1:#d9c7ff;--g2:#f5c6ee;--g3:#c7d4ff}
+[data-mode=biru]{--bg:#f0f8ff;--card:#fff;--tx:#253b56;--ac:#2467a8;--line:#c9e3f9;--g1:#bfe0ff;--g2:#d6ccff;--g3:#b8f0f5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:'Segoe UI',system-ui,sans-serif;line-height:1.7;transition:background .3s,color .3s}
+a{color:var(--ac);font-weight:600;overflow-wrap:anywhere}
+nav{position:sticky;top:0;z-index:1;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;align-items:center;padding:10px;background:var(--card);border-bottom:3px solid var(--g1)}
+nav a{text-decoration:none}
+.mode{display:flex;gap:6px}
+.mode button{border:2px solid transparent;border-radius:99px;padding:4px 14px;cursor:pointer;font:inherit;font-weight:600;color:#3d2a5c}
+.mode button[data-set=pink]{background:#ffc2dc}
+.mode button[data-set=ungu]{background:#d9c7ff}
+.mode button[data-set=biru]{background:#bfe0ff}
+.mode button[aria-pressed=true]{border-color:#3d2a5c}
+header{display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:center;padding:52px 20px;background:linear-gradient(120deg,var(--g1),var(--g2),var(--g3));border-radius:0 0 48px 48px}
+header h1{margin:0;font-size:clamp(1.8rem,5vw,2.7rem);line-height:1.25}
+header p{margin:8px 0}
+.tag{display:inline-block;background:#fff9;border-radius:99px;padding:4px 16px;font-weight:600}
+.robot{width:190px;animation:naik 3s ease-in-out infinite}
+@keyframes naik{50%{transform:translateY(-10px)}}
+@media(prefers-reduced-motion:reduce){.robot{animation:none}html{scroll-behavior:auto}}
+main{max-width:940px;margin:auto;padding:20px}
+section{scroll-margin-top:110px;margin-top:36px}
+h2{color:var(--ac);border-left:10px solid var(--g1);padding-left:12px;line-height:1.3}
+.kotak{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:4px 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-top:8px solid var(--g1);border-radius:22px;padding:18px;transition:transform .2s}
+.card:nth-child(3n+2){border-top-color:var(--g2)}
+.card:nth-child(3n){border-top-color:var(--g3)}
+.card:hover{transform:translateY(-6px)}
+.card h3{margin:8px 0;line-height:1.3}
+.ic{font-size:1.8rem;display:inline-grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--bg)}
+.tabel{overflow-x:auto;border-radius:18px;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;background:var(--card)}
+th{background:var(--g2);color:#3d2a5c}
+th,td{border-bottom:1px solid var(--line);padding:11px 14px;text-align:left}
+iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:22px}
+footer{margin-top:40px;text-align:center;padding:24px;background:linear-gradient(120deg,var(--g1),var(--g2),var(--g3));color:#3d2a5c}
+</style>
+</head>
+<body>
+<nav>
+<a href="#abstrak">Beranda</a><a href="#profesi">Profesi</a><a href="#perbedaan">Perbedaan</a><a href="#video">Video</a><a href="#pustaka">Pustaka</a><a href="#penulis">Penulis</a>
+<span class="mode"><button type="button" data-set="pink">Pink</button><button type="button" data-set="ungu">Ungu</button><button type="button" data-set="biru">Biru</button></span>
+</nav>
+<header>
+<svg class="robot" viewBox="0 0 220 230" role="img" aria-label="Gambar robot">
+<line x1="110" y1="22" x2="110" y2="48" stroke="var(--ac)" stroke-width="6"/>
+<circle cx="110" cy="18" r="11" fill="var(--g1)" stroke="var(--ac)" stroke-width="5"/>
+<rect x="28" y="78" width="20" height="40" rx="10" fill="var(--ac)"/>
+<rect x="172" y="78" width="20" height="40" rx="10" fill="var(--ac)"/>
+<rect x="44" y="46" width="132" height="104" rx="34" fill="#fff" stroke="var(--ac)" stroke-width="6"/>
+<rect x="62" y="66" width="96" height="62" rx="24" fill="#43365f"/>
+<circle cx="88" cy="92" r="9" fill="var(--g3)"/>
+<circle cx="132" cy="92" r="9" fill="var(--g3)"/>
+<path d="M94 110 Q110 122 126 110" fill="none" stroke="var(--g1)" stroke-width="5" stroke-linecap="round"/>
+<rect x="66" y="158" width="88" height="62" rx="22" fill="#fff" stroke="var(--ac)" stroke-width="6"/>
+<circle cx="90" cy="188" r="8" fill="var(--g1)"/>
+<circle cx="110" cy="188" r="8" fill="var(--g2)"/>
+<circle cx="130" cy="188" r="8" fill="var(--g3)"/>
+</svg>
+<div>
+<h1>Brainware &amp; Profesi Era Digital</h1>
+<p class="tag">Learn • Explore • Create</p>
+<p>✍️ Ayudya Puspa Dewi • Sistem Informasi, UIN Sumatera Utara</p>
+</div>
+</header>
+<main><section id="abstrak"><h2>Abstrak</h2><div class="kotak"><p>Teknologi informasi tidak dapat berjalan tanpa manusia yang mengoperasikan dan mengembangkannya, yang disebut <em>brainware</em>. Tulisan ini bertujuan menjelaskan pengertian <em>brainware</em>, mengenalkan profesi dan cara kerja di era digital, serta membandingkan YouTuber dan TikTokers. Penulisan menggunakan tinjauan pustaka dari buku dan artikel jurnal. Kesimpulannya, peluang kerja di bidang digital semakin beragam, mulai dari profesi teknis hingga kreatif, dan menuntut keterampilan yang terus diperbarui.</p><p><strong>Kata kunci:</strong> brainware, profesi teknologi informasi, content creator, kerja remote</p></div></section><section id="pendahuluan"><h2>Pendahuluan</h2><p>Komputer terdiri atas perangkat keras (<em>hardware</em>) dan perangkat lunak (<em>software</em>), tetapi keduanya memerlukan manusia agar bermanfaat (Sutarman, 2012; Kadir, 2014). Perkembangan internet kemudian memperluas peran manusia tersebut, sehingga muncul profesi baru seperti YouTuber, TikTokers, dan <em>clipper</em>.</p></section><section id="brainware"><h2>Pengertian Brainware</h2><p>Brainware atau perangkat sumber daya manusia adalah orang yang terlibat dalam mengoperasikan, mengelola, membangun, dan memanfaatkan sistem komputer. Brainware melengkapi hardware dan software, sebab keduanya tidak berjalan optimal tanpa manusia (Frisdayanti, 2019; Ruqayah dkk., 2018).</p></section><section id="profesi"><h2>Profesi di Bidang Teknologi Informasi</h2><div class="grid"><article class="card"><span class="ic">🧩</span><h3>1. Sistem Analis</h3><p>Menganalisis kebutuhan pengguna lalu merancang sistem, serta menjadi penghubung antara pengguna dan programmer (Jogiyanto, 2005).</p></article><article class="card"><span class="ic">🖥️</span><h3>2. Sistem Administrator</h3><p>Memasang, mengelola, dan merawat server serta sistem operasi, mengatur hak akses, dan membuat cadangan data.</p></article><article class="card"><span class="ic">💻</span><h3>3. Programmer Web</h3><p>Membangun situs dan aplikasi web menggunakan HTML, CSS, JavaScript, PHP, dan basis data (Irsan, 2023).</p></article><article class="card"><span class="ic">🔧</span><h3>4. Teknisi Komputer</h3><p>Merakit, merawat, dan memperbaiki komputer serta memasang perangkat lunak (Ardhana &amp; Mulyodiputro, 2023).</p></article><article class="card"><span class="ic">🌐</span><h3>5. Profesi Jaringan Komputer</h3><p>Merancang, memasang, mengamankan, dan memantau jaringan agar perangkat dapat saling terhubung (Hardiani dkk., 2023; Hidayat dkk., 2023).</p></article><article class="card"><span class="ic">🎨</span><h3>6. Desain Grafis</h3><p>Membuat karya visual seperti logo, poster, infografis, dan materi promosi.</p></article><article class="card"><span class="ic">📱</span><h3>7. Desain Antarmuka Pengguna (UI)</h3><p>Merancang tampilan aplikasi atau situs, seperti tata letak, warna, tombol, dan ikon, agar mudah digunakan (Rizal &amp; Saputra, 2023).</p></article><article class="card"><span class="ic">▶️</span><h3>8. YouTuber</h3><p>Membuat dan mengunggah video di YouTube. Penghasilannya antara lain dari iklan dan sponsor (Burgess &amp; Green, 2018; Hariyanto &amp; Putra, 2022).</p></article><article class="card"><span class="ic">🎵</span><h3>9. TikTokers</h3><p>Membuat video pendek di TikTok. Penghasilannya antara lain dari siaran langsung, afiliasi, dan promosi produk (Nurani &amp; Atmawinata, 2025; Widianti dkk., 2023). Pendapatan kreator juga dapat berubah mengikuti algoritma (Anatasia dkk., 2025).</p></article><article class="card"><span class="ic">✨</span><h3>10. Content Creator</h3><p>Membuat konten berupa tulisan, foto, audio, atau video untuk platform digital. YouTuber dan TikTokers termasuk di dalamnya.</p></article><article class="card"><span class="ic">✂️</span><h3>11. Clipper</h3><p>Memotong video panjang menjadi klip pendek yang menarik, lalu mengunggahnya ke media sosial. Clipper harus mendapat izin dari pemilik video.</p></article><article class="card"><span class="ic">🏡</span><h3>12. Kerja Remote</h3><p>Cara bekerja dari luar kantor dengan memanfaatkan internet, misalnya dari rumah. Kerja remote adalah sistem kerja, bukan satu profesi tertentu (Adiyanti &amp; Sari, 2024).</p></article></div></section><section id="perbedaan"><h2>Perbedaan YouTuber dan TikTokers</h2><p><strong>Tabel 1. Perbandingan YouTuber dan TikTokers</strong></p><div class="tabel"><table><thead><tr><th>Aspek</th><th>YouTuber</th><th>TikTokers</th></tr></thead><tbody><tr><td>Platform</td><td>YouTube</td><td>TikTok</td></tr><tr><td>Durasi umum</td><td>Cenderung panjang, ada juga Shorts</td><td>Cenderung pendek</td></tr><tr><td>Format</td><td>Umumnya mendatar</td><td>Umumnya tegak</td></tr><tr><td>Cara ditemukan</td><td>Pencarian, rekomendasi, langganan</td><td>Terutama halaman For You (FYP)</td></tr><tr><td>Produksi</td><td>Biasanya lebih terencana</td><td>Biasanya cepat dan mengikuti tren</td></tr><tr><td>Penghasilan</td><td>Iklan, keanggotaan, sponsor</td><td>Live, afiliasi, endorsement</td></tr></tbody></table></div></section><section id="video"><h2>Video Pembelajaran</h2><iframe src="https://www.youtube.com/embed/_zo1k1KnIgE" title="Programmers vs Network Engineers vs System Engineers" allowfullscreen></iframe><p>Sumber video: <a href="https://www.youtube.com/watch?v=_zo1k1KnIgE">Programmers vs Network Engineers vs System Engineers</a></p></section><section id="kesimpulan"><h2>Kesimpulan</h2><p>Brainware adalah unsur manusia yang menentukan berjalannya teknologi informasi. Perkembangan internet juga melahirkan profesi dan cara kerja baru, sehingga keterampilan digital perlu terus dipelajari.</p></section><section id="pustaka"><h2>Daftar Pustaka</h2><h3>Buku</h3><ol><li>Burgess, J., &amp; Green, J. (2018). <em>YouTube: Online Video and Participatory Culture</em>. John Wiley &amp; Sons.</li><li>Jogiyanto, H. M. (2005). <em>Analisis dan Desain Sistem Informasi</em>. Yogyakarta: Andi.</li><li>Kadir, A. (2014). <em>Pengenalan Sistem Informasi</em> (Edisi Revisi). Yogyakarta: Andi.</li><li>Sutarman. (2012). <em>Pengantar Teknologi Informasi</em>. Jakarta: Bumi Aksara.</li></ol><h3>Artikel Jurnal</h3><ol><li>Adiyanti, S. A., &amp; Sari, R. M. (2024). Pengaruh fleksibilitas jam kerja dan gaji terhadap produktivitas kerja para pekerja remote. <em>Remik</em>, 8(1), 66–72.</li><li>Anatasia, C. P., dkk. (2025). Dampak perubahan algoritma TikTok terhadap ketidakstabilan pendapatan content creator. <em>Yos Soedarso Economics Journal</em>, 7(3).</li><li>Ardhana, V. Y. P., &amp; Mulyodiputro, M. D. (2023). Pelatihan perakitan komputer untuk meningkatkan keterampilan bagi santri di Ponpes Al Mutmainnah. <em>Jurnal Pengabdian Literasi Digital Indonesia</em>, 2(2), 49–54.</li><li>Frisdayanti, A. (2019). Peranan brainware dalam sistem informasi manajemen. <em>Jurnal Ekonomi Manajemen Sistem Informasi</em>, 1(1), 60–69.</li><li>Irsan, M. (2023). Pelatihan pemrograman web dasar sebagai pembekalan pengetahuan teknologi informasi pada SMP Al Qalam. <em>Jurnal Pengabdian Masyarakat Bangsa</em>, 1(10).</li><li>Nurani, S. R., &amp; Atmawinata, M. R. (2025). Strategi para konten kreator untuk meningkatkan penghasilan di era digitalisasi melalui live TikTok. <em>Gemilang</em>, 5(4), 323–334.</li><li>Rizal, S., &amp; Saputra, S. A. (2023). Perancangan UI/UX design pada aplikasi jasa freelancer. <em>Jurnal Ilmiah Matrik</em>, 25(1).</li><li>Ruqayah, F., Mintarsih, T., &amp; Mahmudin. (2018). Kompetensi brainware dalam eksistensi sistem informasi. <em>JILS</em>, 1(1).</li><li>Widianti, M. A., Maulidia, A., Amanda, A. F., &amp; Azahra, V. L. (2023). Kreativitas menjadi pendapatan: Pemanfaatan TikTok menjadi media penghasilan di era 5.0. <em>Sinestesia</em>, 13(2).</li><li>Hariyanto, A., &amp; Putra, A. (2022). Konten kreator YouTube sebagai sumber penghasilan (telaah kritis hukum ekonomi syari’ah). <em>Al-Hukmi</em>, 3(2), 243–262.</li><li>Hidayat, S., Silvanie, A., Rifiyanti, H., Syah, S., &amp; Kurniawan, A. (2023). Bimbingan teknis perancangan jaringan dan keamanan internet bagi siswa SMK. <em>Surya Abdimas</em>, 7(3), 442–449.</li><li>Hardiani, T., Silmina, E. P., &amp; Wijayanto, D. (2023). Pelatihan jaringan komputer menggunakan Cisco Packet Tracer di SMK Ar Rahmah Bantul. <em>Dharma Raflesia</em>, 21(1), 90–97.</li></ol></section><section id="penulis"><h2>Identitas Penulis</h2><div class="tabel"><table><thead><tr><th>Data</th><th>Keterangan</th></tr></thead><tbody><tr><td>Nama</td><td>Ayudya Puspa Dewi</td></tr><tr><td>Perguruan Tinggi</td><td>Universitas Islam Negeri Sumatera Utara</td></tr><tr><td>Program Studi</td><td>Sistem Informasi</td></tr><tr><td>Mata Kuliah</td><td>Pengantar Teknologi Informasi</td></tr></tbody></table></div></section></main>
+<footer>© 2026 Ayudya Puspa Dewi</footer>
+<script>
+function setMode(m){
+  document.documentElement.dataset.mode=m;
+  document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===m));
+  try{localStorage.setItem('mode',m)}catch(e){}
+}
+let awal='pink';
+try{awal=localStorage.getItem('mode')||awal}catch(e){}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>setMode(b.dataset.set));
+setMode(awal);
+</script>
+</body>
+</html>
